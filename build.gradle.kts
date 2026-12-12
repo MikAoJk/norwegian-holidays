@@ -8,7 +8,7 @@ val junitJupiterVersion = "6.1.3"
 val ktfmtVersion = "0.44"
 
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     id("com.diffplug.spotless") version "8.12.0"
     id("com.vanniktech.maven.publish") version "0.37.0"
 }
